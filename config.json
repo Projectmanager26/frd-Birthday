@@ -1,16 +1,16 @@
 {
   "meta": {
-    "pageTitle": "Happy Birthday Queen ✨👑",
-    "recipientName": "Sakshi",
-    "defaultTheme": "nebulaViolet",
+    "pageTitle": "Happiest Birthday Tishuuu",
+    "recipientName": "Tisha",
+    "defaultTheme": "cosmicBlue",
     "waxSealMonogram": "♛"
   },
   "curtain": {
     "badge": "BIRTHDAY COUNTDOWN",
     "title": "Happy Birthday Countdown 👑",
     "subtitle": "A special birthday surprise is waiting behind the curtains",
-    "nextBirthdayMonth": 2,
-    "nextBirthdayDay": 11,
+    "nextBirthdayMonth": 12,
+    "nextBirthdayDay": 16,
     "ctaText": "✨ Tap To Open Curtains ✨"
   },
   "vault": {
@@ -18,7 +18,7 @@
     "title": "Secret Passcode",
     "subtitle": "Enter our passcode to unlock your birthday surprise.",
     "passcodes": [
-      "1102"
+      "1612"
     ],
     "placeholder": "Passcode...",
     "button": "Unlock Celebration ✨",
@@ -32,7 +32,7 @@
     "enabled": true,
     "title": "Birthday Celebration Vibe",
     "artist": "Made Just For You",
-    "file": "assets/music/song.wav",
+    "file": "assets/music/song.mp3",
     "fallbackSynth": true,
     "playLabel": "Play",
     "pauseLabel": "Pause"
@@ -80,7 +80,7 @@
   ],
   "hero": {
     "kicker": "CELEBRATING YOU",
-    "subtitle": "Make your birthday wish, explore your memories from small age to till now, and celebrate your special day!",
+    "subtitle": "Make your birthday wish, scroll through your favorite moments, and celebrate your special day!",
     "intro": {
       "line1": "Today isn't just another day...",
       "line2": "Today is YOUR day.",
@@ -92,7 +92,7 @@
     "enabled": true,
     "title": "Seconds You've Made The World Brighter",
     "subtitle": "Every single moment since you arrived",
-    "birthDateISO": "2005-02-11T00:00:00",
+    "birthDateISO": "2003-12-16T00:00:00",
     "labels": {
       "days": "Days",
       "hours": "Hours",
@@ -106,68 +106,68 @@
     "wishTitle": "Your Wish Has Been Sent to the Stars. ✨"
   },
   "photos": {
-    "title": "From Small Age to Till Now 📸",
-    "subtitle": "Scroll through your favorite memories from small age to till now.",
+    "title": "Your Best Moments & Vibes 📸",
+    "subtitle": "Scroll through some of your favorite snapshots and brightest smiles.",
     "items": [
       {
         "image": "assets/photos/p1.jpg",
         "isPng": false,
-        "era": "01 • TINY KID",
+        "era": "01 • PURE RADIANCE",
         "color": "#ff4d88",
-        "emoji": "🍼",
-        "caption": "Where The Cuteness Started",
-        "story": "Tiny cheeks and big curiosity from day one."
+        "emoji": "✨",
+        "caption": "Lighting Up Every Room",
+        "story": "Effortless charm and a smile that makes every moment brighter."
       },
       {
         "image": "assets/photos/p2.jpg",
         "isPng": false,
-        "era": "02 • CHILDHOOD",
+        "era": "02 • GOLDEN SMILE",
         "color": "#ffe4b5",
-        "emoji": "🧸",
-        "caption": "Pure Mischief & Smiles",
-        "story": "Endless energy and the brightest smile in every room."
+        "emoji": "☀️",
+        "caption": "Pure Sunshine Energy",
+        "story": "The kind of warmth and joy that turns ordinary days into memories."
       },
       {
         "image": "assets/photos/p3.jpg",
         "isPng": false,
-        "era": "03 • SCHOOL DAYS",
+        "era": "03 • MAIN CHARACTER",
         "color": "#38bdf8",
-        "emoji": "🎒",
-        "caption": "Growing Up Fast",
-        "story": "Backpacks, big dreams, and becoming everyone's favorite."
+        "emoji": "💫",
+        "caption": "Unmatched Vibe",
+        "story": "Confidence, grace, and always owning the moment."
       },
       {
         "image": "assets/photos/p4.jpg",
         "isPng": false,
-        "era": "04 • TEEN YEARS",
+        "era": "04 • GOOD TIMES",
         "color": "#c084fc",
-        "emoji": "🎧",
-        "caption": "Finding Your Spark",
-        "story": "Inside jokes, playlists, and unforgettable chapters."
+        "emoji": "🎀",
+        "caption": "Favourite Snapshots",
+        "story": "Little moments, big laughs, and memories worth keeping forever."
       },
       {
         "image": "assets/photos/p5.jpg",
         "isPng": false,
-        "era": "05 • GLOW-UP",
+        "era": "05 • EFFORTLESS GRACE",
         "color": "#ff758f",
-        "emoji": "✨",
-        "caption": "Effortless Confidence",
-        "story": "Stepping into every room with grace and joy."
+        "emoji": "🌸",
+        "caption": "Simply Iconic",
+        "story": "Always glowing, always genuine, and always 100% yourself."
       },
       {
         "image": "assets/photos/p6.jpg",
         "isPng": false,
-        "era": "06 • TILL NOW",
+        "era": "06 • BIRTHDAY STAR",
         "color": "#ff4d88",
         "emoji": "👑",
-        "caption": "Today's Birthday Star",
-        "story": "Look how far you've come—and the best is still ahead!"
+        "caption": "Today's Birthday Queen",
+        "story": "Celebrating the amazing person you are today—and everything ahead!"
       }
     ],
     "nextCard": {
       "enabled": true,
       "title": "And Here's To What's Next ✨",
-      "text": "From your earliest childhood moments to right now—here is to every new chapter and smile waiting ahead!"
+      "text": "Here is to making even more unforgettable memories, endless laughter, and shining chapters ahead!"
     }
   },
   "reasons": {
@@ -217,19 +217,15 @@
   },
   "envelope": {
     "sectionTitle": "A Special Letter For You",
-    "frontLabel": "PRIVATE KEEPSAKE FOR SAKSHI",
+    "frontLabel": "PRIVATE KEEPSAKE FOR TISHA",
     "sealPrompt": "Tap the wax seal to break it",
     "crest": "ROYAL EDITION • PERSONAL KEEPSAKE",
-    "greeting": "Dear Sakshi,",
+    "greeting": "Dear Tisha,",
     "paragraphs": [
-      "Many, many happy returns of the day! ❤️🎂",
-      "First of all, I wish you a very happy birthday! May this year bring you endless happiness, success, peace, and countless beautiful memories.",
-      "I want to tell you something: never try to be the moon, which depends on someone else's light to shine. Be the SUN! ☀️ Be your own source of light. Shine so brightly that you not only illuminate your own world, but also bring light into the lives of your family, friends, and everyone who matters to you.",
-      "Never let someone else decide your worth, and never wait for someone to appreciate your shine. Believe in yourself, chase your dreams, build your own identity, and become someone you are genuinely proud of.",
-      "There will be days when life gets difficult, when things don't go as planned, and when you might even doubt yourself. Remember—even the sun faces clouds, yet it never stops shining.",
-      "I wish that you grow not just in age, but in wisdom, strength, confidence, and kindness. May you achieve everything you dream of and become the best version of yourself.",
-      "And no matter how far life takes us or how busy things get, I hope we always keep this friendship alive.",
-      "Once again, Happy Birthday! Keep smiling, keep growing, and never stop shining. Be the reason your world becomes a little brighter. ❤️"
+      "Happy Birthday to the most beautiful soul! ❤️",
+      "I don't know how to put into words how special you are to me, but I'm so grateful that life gave me a person like you. You're more than just a best friend; you're a little piece of happiness in my life, my comfort, and one of my favourite blessings.",
+      "Thank you for all the beautiful memories, endless laughter, silly moments, and for simply being YOU. I wish you a lifetime of happiness, endless success, genuine love, and everything your heart silently wishes for.",
+      "No matter where life takes us, you'll always hold a special place in my heart. Keep smiling, keep shining, and never forget how much you mean to me. I love you endlessly, my girl. Forever my favourite person! 🥹🎀❤️"
     ],
     "signOff": "With warmest wishes,",
     "signature": "Your Friend"
