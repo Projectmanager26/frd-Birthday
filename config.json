@@ -18,12 +18,12 @@
     "title": "Secret Passcode",
     "subtitle": "Enter our passcode to unlock your birthday surprise.",
     "passcodes": [
-      "1612"
+      "2003"
     ],
     "placeholder": "Passcode...",
     "button": "Unlock Celebration ✨",
     "hintBtn": "Need a hint?",
-    "hint": "Hint: Your special 4-digit date (DDMM) ✨",
+    "hint": "Hint: Your special 4-digit date (YYYY/2003🤫) ✨",
     "wrong": "Wrong passcode — try your special 4 digits!",
     "loadingKicker": "UNLOCKING COSMOS",
     "loadingText": "Preparing your birthday sky..."
